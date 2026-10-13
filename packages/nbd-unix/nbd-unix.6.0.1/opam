@@ -36,10 +36,10 @@ build: [
 dev-repo: "git+https://github.com/xapi-project/nbd.git"
 url {
   src:
-    "https://github.com/xapi-project/nbd/releases/download/6.0.1/nbd-6.0.1.tbz"
+    "https://github.com/xapi-project/nbd/archive/refs/tags/6.0.1+pipelining.tar.gz"
   checksum: [
-    "sha256=2bd3db48f84d5cc3e67ef46d323034118a6936276b2ca2689c871733482d59d0"
-    "sha512=c8588b81a7e99609c934b7f720caf50d0cee1fd3f86465ead3f9a5da2de94cb8d14a767b365efe66f5e75112889bf2debc97b33f71ec58afb877b06c11d49c22"
+    "sha256=816950faff7469cd56d59a339b03a9b19fe606d067af6f7f0db7ecf55ce97997"
+    "sha512=4c2b9aa5c1620b9c44140656ab2957eb0e1cdfb5a2654bc7ccbe501e4eed95d532f85a71b828b2b96b883d431b6f318ccb2e09ed389a10a5422b9dbc31ca447a"
   ]
 }
-x-commit-hash: "aa1bfc5eb58c1defd89cd96bb98f7b6a72fadf42"
+x-commit-hash: "9d3ecbc889042d328519c4456af276a65f7e238e"
